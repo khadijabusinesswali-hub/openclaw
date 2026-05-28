@@ -1,0 +1,17 @@
+{
+  "name": "phoneopia-wa-service",
+  "version": "1.0.0",
+  "description": "WhatsApp microservice for Phoneopia",
+  "main": "wa-service.js",
+  "scripts": {
+    "start": "node wa-service.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.7.2",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}
